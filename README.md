@@ -16,7 +16,8 @@ Estudo **Análise e Desenvolvimento de Sistemas** e tenho experiência com supor
 </p>
 
 <p align="center">
-  <a href="https://github.com/Blayblack/Blayblack/blob/main/PROJETOS.md"><strong>Ver os seis projetos</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Blayblack/Blayblack/blob/main/PROJETOS.md"><strong>Detalhes dos projetos</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/users/Blayblack/projects/1">Quadro no GitHub Projects</a> &nbsp; · &nbsp;
   <a href="https://github.com/Blayblack?tab=repositories">Repositórios públicos</a>
 </p>
 
