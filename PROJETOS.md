@@ -1,53 +1,69 @@
-[← Voltar ao perfil](https://github.com/Blayblack)
+[← Perfil](https://github.com/Blayblack) · [Todos os downloads](https://github.com/Blayblack/Blayblack/releases/tag/apps-2026.12) · [Quadro de projetos](https://github.com/users/Blayblack/projects/1)
 
 # Projetos de Blayblack
 
 [Porto](#porto) · [Lance](#lance) · [Pulso Mobile](#pulso-mobile-security) · [Pulso Desktop](#pulso-desktop) · [Flight Paradise](#flight-paradise-3d) · [Pulso Definitions](#pulso-malware-definitions)
 
+## Como instalar
+
+**Android** · Escolha o APK do aplicativo e abra-o em **Downloads**. Se o Android pedir permissão para instalar por essa fonte, autorize apenas se confiar na origem e revogue a permissão depois. As versões de 64 bits incluem ARM64 e x86-64. Se uma instalação anterior tiver assinatura diferente, preserve os dados antes de fazer qualquer mudança.
+
+**Windows** · Leia as [limitações do instalador](#pulso-desktop). A primeira instalação precisa de internet para baixar o Python e as dependências. Mantenha as proteções do sistema ativas.
+
+**Verificação** · Compare o SHA-256 do arquivo baixado com o valor correspondente em [SHA256SUMS.txt](https://github.com/Blayblack/Blayblack/releases/download/apps-2026.12/SHA256SUMS.txt). No PowerShell, use `Get-FileHash .\PULSO_TI_Setup_6.0_Windows_x64.exe -Algorithm SHA256` na pasta de download. Se os valores forem diferentes, descarte o arquivo.
+
+Os APKs tiveram a assinatura verificada. A instalação em aparelhos físicos ainda não foi validada nesta publicação. Os ZIPs com “Fontes” servem para recompilar os aplicativos.
+
 ## Porto
 
-**Android · Versão 1.0** &nbsp; `Java` `SMB` `Rede local`
+**[↓ Baixar Porto 1.0 para Android](https://github.com/Blayblack/Blayblack/releases/download/apps-2026.12/Porto-1.0.apk)** · APK de 4,9 MiB · Android 9+
 
-Queria organizar as pastas do meu servidor pelo celular. Com o Porto, posso abrir um compartilhamento de rede, criar pastas e mover, enviar ou baixar arquivos sem passar pelo computador.
+Criei o Porto para organizar os arquivos do meu servidor pelo celular. Ele permite abrir pastas compartilhadas, enviar arquivos e mover documentos sem passar pelo computador.
 
-O app usa as permissões do servidor. A senha fica apenas na sessão, e os envios passam por um arquivo temporário para evitar a substituição de arquivos existentes.
+1. Conecte o celular à mesma rede de confiança do servidor e habilite o compartilhamento SMB.
+2. Informe o endereço do servidor e toque em **Testar conexão**.
+3. Use as credenciais do compartilhamento e toque em **Conectar**. As permissões de cada pasta são definidas no servidor.
+
+[Código-fonte do Porto 1.0](https://github.com/Blayblack/Blayblack/releases/download/apps-2026.12/Porto-1.0-Fontes.zip) · Inclui os scripts de compilação, os avisos de licença e os fontes da biblioteca jcifs-ng.
 
 ## Lance
 
-**Android · Versão 3.3** &nbsp; `Stockfish 19` `PGN` `NNUE`
+**[↓ Baixar Lance 3.3 para Android](https://github.com/Blayblack/Blayblack/releases/download/apps-2026.12/Lance-3.3.apk)** · APK de 81,6 MiB · Android 10+ de 64 bits
 
-Um tabuleiro para treinar e revisar partidas de xadrez offline. Posso importar uma partida em PGN, voltar até um lance decisivo e testar outra continuação com a análise do Stockfish.
+O Lance permite treinar offline e rever lances com o Stockfish 19. Reserve pelo menos 120 MB livres depois da instalação para os arquivos de análise.
 
-Para estudar uma posição isolada, o app permite conferir a disposição das peças e indicar de quem é a vez, os direitos de roque e a possibilidade de captura *en passant*.
+Abra **Revisar partida → Colar PGN**, importe uma partida encerrada e toque em **Analisar**. A revisão dispensa captura de tela. Use a assistência apenas em treinos que a permitam.
+
+[Código-fonte do Lance 3.3 e do Stockfish modificado](https://github.com/Blayblack/Blayblack/releases/download/apps-2026.12/Lance-3.3-Fontes.zip) · GNU GPLv3 · Inclui a rede neural, as tabelas, as licenças e as instruções de compilação.
 
 ## Pulso Mobile Security
 
-**Android · Em desenvolvimento** &nbsp; `Segurança` `Privacidade`
+**[↓ Baixar Pulso Mobile 22 para Android](https://github.com/Blayblack/Blayblack/releases/download/apps-2026.12/PulsoMobileSecurity22.apk)** · APK de 44,9 MiB · Android 10+ de 64 bits
 
-A proposta é reunir a análise de arquivos, o bloqueio de chamadas indesejadas e o gerenciamento de senhas no celular. Um dos desafios é explicar o que motivou cada alerta e quais ações o usuário pode tomar.
+**Prévia de depuração.** Abra **Antivírus** e escolha a verificação rápida para comparar os aplicativos visíveis com os indicadores locais. Confira se houve itens incompletos no relatório. A versão 22 usa armazenamento separado da versão 21.
+
+A VPN automática usa servidores voluntários que podem registrar conexões. O e-mail temporário depende de um provedor externo. Evite dados sensíveis nesta versão e mantenha a proteção do dispositivo ativa.
 
 ## Pulso Desktop
 
-**Windows · Em desenvolvimento** &nbsp; `Monitoramento` `Redes`
+**[↓ Baixar Pulso TI 6.0 para Windows](https://github.com/Blayblack/Blayblack/releases/download/apps-2026.12/PULSO_TI_Setup_6.0_Windows_x64.exe)** · EXE de 9,8 MiB · Windows 10 ou 11 x64
 
-Estou desenvolvendo um painel para acompanhar o computador e investigar problemas de rede. A ideia é comparar o uso de recursos do sistema com a atividade das conexões na mesma tela.
+**Prévia sem assinatura digital.** O instalador ainda não foi validado em um computador Windows. Se o sistema bloquear a instalação, mantenha as proteções ativas.
+
+Feche a versão anterior, confira o hash e abra o instalador com acesso à internet. Após a instalação, entre em **Ferramentas → Central Pro** e execute o autodiagnóstico. O painel reúne inventário, diagnóstico de rede e comparação de arquivos. Os backups ZIP desta edição não têm criptografia.
 
 ## Flight Paradise 3D
 
-**Android · Em desenvolvimento** &nbsp; `Simulação de voo` `3D`
+**[↓ Baixar Flight Paradise 3D 0.1.0 para Android](https://github.com/Blayblack/Blayblack/releases/download/apps-2026.12/FlightParadise-0.1.0.apk)** · APK de 48,8 MiB · Android 7+ de 64 bits
 
-Um simulador de voo em torno de uma ilha tropical. O projeto explora como adaptar a pilotagem à tela do celular, da escolha do avião à visão de dentro da cabine. O modo multijogador em rede local está nos planos.
+Protótipo de voo em uma ilha com quatro aeronaves. Use o celular na horizontal, escolha o avião e a qualidade gráfica e toque em **Voar solo**. Use o acelerador e os controles de direção. **Cabine / Externa** alterna a câmera.
+
+Para testar a rede local, conecte os dois aparelhos ao mesmo Wi-Fi de confiança. Em um deles, escolha **Criar host Wi-Fi**. No outro, digite o IP local do anfitrião e toque em **Entrar no host**. O modo usa UDP na porta 24567. O voo solo e a conexão entre duas instâncias foram testados no Godot, sem validação entre dois celulares.
 
 ## Pulso Malware Definitions
 
-**Repositório público** &nbsp; `SHA-256` `GitHub Actions`
+**[Abrir o repositório e a documentação](https://github.com/Blayblack/pulso-malware-definitions)** · Dados e automação
 
-Base de indicadores para o Pulso Mobile. Um fluxo do GitHub Actions foi preparado para atualizar a lista de hashes a partir do MalwareBazaar. A sincronização depende da configuração da chave de acesso.
+A base de indicadores SHA-256 do Pulso dispensa instalação separada. A sincronização depende da configuração do serviço. Confira a data da última atualização. Um arquivo sem correspondência ainda pode ser malicioso.
 
-A comparação identifica correspondências exatas. Um arquivo sem correspondência ainda pode ser malicioso.
-
-[Consultar o repositório e a documentação](https://github.com/Blayblack/pulso-malware-definitions)
-
----
-
-[Voltar ao perfil](https://github.com/Blayblack) · [Voltar ao índice](#projetos-de-blayblack)
+[Voltar ao índice](#projetos-de-blayblack) · [Ver todos os downloads](https://github.com/Blayblack/Blayblack/releases/tag/apps-2026.12)
